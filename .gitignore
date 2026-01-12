@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment Variables
+.env
+
+# Storage and Data
+storage/temp/*
+storage/output/*
+!storage/temp/.gitkeep
+!storage/output/.gitkeep
+dump.rdb
+
+# MacOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Project specific temp files (if they end up in root)
+*.wav
+*.mp3
+*.webm
+*.vtt
+*.mp4
+*.srt
